@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { JOURNAL_ARTICLES, SITE_CONFIG } from "@/lib/site-data";
+import { JOURNAL_ARTICLES, PLATFORMS, SITE_CONFIG } from "@/lib/site-data";
 
 export const dynamic = "force-static";
 
@@ -51,6 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const platformRoutes: MetadataRoute.Sitemap = PLATFORMS.map((platform) => ({
+    url: `${SITE_CONFIG.url}/platforms/${platform.id}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.9,
+  }));
+
   const journalRoutes: MetadataRoute.Sitemap = JOURNAL_ARTICLES.map((article) => ({
     url: `${SITE_CONFIG.url}/journal/${article.slug}`,
     lastModified: now,
@@ -58,5 +65,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...staticRoutes, ...journalRoutes];
+  return [...staticRoutes, ...platformRoutes, ...journalRoutes];
 }

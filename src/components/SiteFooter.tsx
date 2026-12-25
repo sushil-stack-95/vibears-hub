@@ -44,15 +44,13 @@ export function SiteFooter() {
             <ul className="mt-4 space-y-2.5">
               {PLATFORMS.map((platform) => (
                 <li key={platform.id}>
-                  <a
-                    href={platform.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href={`/platforms/${platform.id}`}
                     className="group inline-flex items-center gap-1 text-[14px] text-[#5B616B] transition-colors hover:text-[#141518]"
                   >
                     {platform.name}
                     <ArrowUpRight className="h-3.5 w-3.5 opacity-60 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

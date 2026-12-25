@@ -143,11 +143,9 @@ export default function HomePage() {
               <div className="grid grid-cols-2 gap-4 items-start">
                 <div className="flex flex-col gap-4">
                   {[PLATFORMS[0], PLATFORMS[2]].map((platform, i) => (
-                    <a
+                    <Link
                       key={platform.id}
-                      href={platform.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href={`/platforms/${platform.id}`}
                       className={`group relative overflow-hidden rounded-3xl border border-[#E8E5DF] bg-white p-5 card-elevated card-elevated-hover ${
                         i === 1 ? "animate-float-delayed" : ""
                       }`}
@@ -177,19 +175,17 @@ export default function HomePage() {
                           className="mt-3 text-[11.5px] font-semibold"
                           style={{ color: platform.accentHex }}
                         >
-                          {platform.subdomain}
+                          View details &rarr;
                         </p>
                       </div>
-                    </a>
+                    </Link>
                   ))}
                 </div>
                 <div className="flex flex-col gap-4 sm:pt-7">
                   {[PLATFORMS[1], PLATFORMS[3]].map((platform, i) => (
-                    <a
+                    <Link
                       key={platform.id}
-                      href={platform.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href={`/platforms/${platform.id}`}
                       className={`group relative overflow-hidden rounded-3xl border border-[#E8E5DF] bg-white p-5 card-elevated card-elevated-hover ${
                         i === 0 ? "animate-float-slow" : ""
                       }`}
@@ -219,10 +215,10 @@ export default function HomePage() {
                           className="mt-3 text-[11.5px] font-semibold"
                           style={{ color: platform.accentHex }}
                         >
-                          {platform.subdomain}
+                          View details &rarr;
                         </p>
                       </div>
-                    </a>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -287,7 +283,12 @@ export default function HomePage() {
                       {platform.category}
                     </span>
                     <h3 className="mt-1 font-display text-[22px] font-bold text-[#141518]">
-                      {platform.name}
+                      <Link
+                        href={`/platforms/${platform.id}`}
+                        className="transition-colors hover:text-[#E11D48]"
+                      >
+                        {platform.name}
+                      </Link>
                     </h3>
                   </div>
                 </div>
@@ -295,6 +296,20 @@ export default function HomePage() {
                   {platform.subdomain}
                 </span>
               </div>
+
+              <Link
+                href={`/platforms/${platform.id}`}
+                className="relative mt-5 block overflow-hidden rounded-2xl border border-[#ECE8E0] bg-[#FAF9F6]"
+              >
+                <img
+                  src={`/platforms/${platform.id}.png`}
+                  alt={`${platform.name} preview screenshot`}
+                  width={1200}
+                  height={675}
+                  loading="lazy"
+                  className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </Link>
 
               <p className="mt-5 text-[15px] leading-[1.7] text-[#4F555F]">
                 {platform.description}
@@ -328,10 +343,14 @@ export default function HomePage() {
                 ))}
               </ul>
 
-              <div className="mt-auto flex flex-wrap items-center justify-between gap-4 border-t border-[#EFECE6] pt-6">
-                <span className="text-[12.5px] font-medium text-[#5B616B]">
-                  Ideal for: <strong className="text-[#141518]">{platform.audience}</strong>
-                </span>
+              <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-[#EFECE6] pt-6">
+                <Link
+                  href={`/platforms/${platform.id}`}
+                  className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#141518] underline decoration-[#DCD7CE] underline-offset-4 transition-colors hover:text-[#E11D48] hover:decoration-[#E11D48]"
+                >
+                  View Details &amp; Preview
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
                 <a
                   href={platform.url}
                   target="_blank"
@@ -339,7 +358,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-1.5 rounded-full bg-[#141518] px-5 py-2.5 text-[13.5px] font-semibold text-[#FAF9F6] transition-all hover:bg-[#2A2D34] group-hover:shadow-md"
                 >
                   Open App
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                  <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </div>
             </article>
