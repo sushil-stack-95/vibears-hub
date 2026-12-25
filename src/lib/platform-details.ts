@@ -39,9 +39,9 @@ export const PLATFORM_DETAILS: Record<PlatformId, PlatformDetail> = {
       "Vibears Shayari brings together Hindi, Hinglish, English, and Punjabi couplets in a calm, distraction-free anthology — complete with a built-in 10-second Reel Studio and custom digital gift cards.",
     screenshot: "/platforms/shayari.png",
     screenshotAlt:
-      "Vibears Shayari web and mobile interface preview showing Hindi, Hinglish, English, and Punjabi poetry filters, 10s Reel Studio, and digital gift cards",
+      "Live screenshot of shayari.vibears.in showing mood filter pills, search bar, Hinglish poetry cards, WhatsApp sharing, Write Your Own, and Photo / Reel Studio",
     screenshotCaption:
-      "Concept preview of the Vibears Shayari reading experience across desktop and mobile browsers, featuring multilingual filters and quick visual creation tools.",
+      "Live screenshot from shayari.vibears.in showing mood filter pills, search, Hinglish poetry cards, WhatsApp sharing, Write Your Own, and the Photo / Reel Studio.",
     overviewParagraphs: [
       "Whether you are looking for a poetic two-liner for a quiet evening, a warm birthday message in Hinglish, classic Hindi verse, or expressive Punjabi couplets, Vibears Shayari keeps every mood thoughtfully organized in one clean place. Instead of scattering favorites across noisy feeds, readers can browse curated categories designed around genuine human emotions.",
       "What sets Vibears Shayari apart is the bridge between reading and creative expression. Any favorite line can be elevated inside the built-in 10s Reel Studio — turning words into crisp vertical visual stories ready for sharing with friends and family. When a celebration or milestone calls for something personal, lightweight digital gift cards make sending poetry feel memorable.",
@@ -125,9 +125,9 @@ export const PLATFORM_DETAILS: Record<PlatformId, PlatformDetail> = {
       "Divya Granth presents timeless spiritual literature, structured chapters, and quiet verse reflections inside a calm interface crafted for slow, focused reading on any device.",
     screenshot: "/platforms/divyagranth.png",
     screenshotAlt:
-      "Divya Granth spiritual reading interface preview showing calm typography, structured scripture chapters, and soft amber visual accents on desktop and tablet",
+      "Live screenshot of divyagranth.vibears.in displaying Bhakti Granth library, Bhajan & Aarti audio, Sadhana Tracker, Upcoming Festivals & Vrats, and AI Jyotish button",
     screenshotCaption:
-      "Concept preview of Divya Granth highlighting structured chapter navigation, serene contrast, and distraction-free verse typography.",
+      "Live screenshot from divyagranth.vibears.in featuring the Bhakti Granth Library, Bhajan & Aarti audio, Sadhana Tracker, Upcoming Festivals & Vrats, and AI Jyotish assistant.",
     overviewParagraphs: [
       "Sacred texts deserve a slower, more respectful rhythm than ordinary web pages offer. Divya Granth was built inside the Vibears ecosystem to bring spiritual literature and classical wisdom into a clean, accessible reading experience that feels peaceful from the very first glance.",
       "Instead of overwhelming readers with dense walls of text or distracting banners, chapters and verses are arranged with clear hierarchy, generous margins, and soft warm contrast. That clarity helps both longtime readers returning to familiar passages and younger family members exploring heritage literature for the first time.",
@@ -211,9 +211,9 @@ export const PLATFORM_DETAILS: Record<PlatformId, PlatformDetail> = {
       "Bal Kadam creates a warm, parent-trusted reading corner full of imaginative tales, moral fables, and clear early-learning pages designed for calm, joyful screen time.",
     screenshot: "/platforms/balkadam.png",
     screenshotAlt:
-      "Bal Kadam kids storytelling and learning platform preview with friendly illustrated story thumbnails, emerald accents, and clean category filters",
+      "Live screenshot of balkadam.vibears.in showing the ad-free, DPDP-safe Kids Learning & Sanskar landing page for ages 1 to 6 with 3-in-1 age-adaptive paths",
     screenshotCaption:
-      "Concept preview of Bal Kadam showcasing friendly story categories, approachable card layouts, and calm family-safe reading.",
+      "Live screenshot from balkadam.vibears.in showcasing the 100% ad-free, DPDP-safe Kids Learning & Sanskar experience with 3-in-1 age-adaptive paths (1–6 years).",
     overviewParagraphs: [
       "Parents today look for digital spaces that spark imagination and kindness without overstimulating young readers. Bal Kadam focuses on the quieter charm of classic storytelling — clear plots, relatable characters, and thoughtful morals that encourage curiosity long after reading time ends.",
       "Every page is intentionally approachable for early readers and families reading aloud together. Short paragraphs, crisp typography, and warm visual accents help children follow along confidently whether during bedtime routines, relaxed weekend afternoons, or guided practice.",
@@ -289,85 +289,85 @@ export const PLATFORM_DETAILS: Record<PlatformId, PlatformDetail> = {
   },
   homepulse: {
     id: "homepulse",
-    seoTitle: "HomePulse — Smart Home & Utility App",
+    seoTitle: "HomePulse — Privacy-First Family Safety & SOS",
     seoDescription:
-      "Meet HomePulse: a lightweight smart home and household utility web app built to keep everyday routines, checklists, and reminders clear.",
-    heroHeadline: "Lightweight everyday organization built for modern households.",
+      "HomePulse offers privacy-first family check-ins, on-demand pings, shared alarms, Senior Simple Mode, and one-tap SOS with 112 dialer and SMS fallback.",
+    heroHeadline: "Jasoosi nahi, Parivaar ki Dekhbhaal.",
     heroSubtitle:
-      "HomePulse simplifies daily home routines with a clean, fast web utility designed to keep checklists, reminders, and small household details effortlessly organized.",
+      "HomePulse brings private family check-ins, shared meal & medicine alarms, Safe Zones, Senior Simple Mode, and one-tap SOS together — 100% ad-free and built to protect both battery and privacy.",
     screenshot: "/platforms/homepulse.png",
     screenshotAlt:
-      "HomePulse smart home utility app preview displaying clean household checklist widgets, progress ring, maintenance reminders, and indigo-blue dashboard cards",
+      "Live screenshot of HomePulse showing privacy-first family safety features including On-Demand Ping, Shared Alarms, One-Tap SOS, and Senior Mode",
     screenshotCaption:
-      "Concept preview of HomePulse illustrating calm household organization widgets across desktop and mobile screens.",
+      "Live screenshot from homepulse.vibears.in displaying On-Demand Ping, Shared Alarms, One-Tap SOS, Senior Simple Mode, and Android/iOS beta download links.",
     overviewParagraphs: [
-      "Keeping a household running smoothly involves dozens of small recurring tasks, checklists, and reminders that too often end up scattered across chat threads and paper slips. HomePulse tackles that everyday friction with a calm, practical web interface anyone at home can understand at a glance.",
-      "Rather than copying bloated enterprise dashboards with steep learning curves, HomePulse prioritizes speed, clarity, and instant access. Clean cards and straightforward interactions make checking off routines or reviewing upcoming household items feel effortless.",
-      "Built as the practical utility pillar of Vibears.in, HomePulse runs smoothly right inside mobile and desktop browsers — bringing modern, dependable organization to families without complicated setup.",
+      "Many family tracking apps feel intrusive, drain phone batteries nonstop, or monetize location data behind the scenes. HomePulse takes the opposite approach — built around 'Jasoosi nahi, Parivaar ki Dekhbhaal' with zero 24/7 spy tracking, zero data selling, and 100% ad-free protection.",
+      "Family members can send simple on-demand check-in pings (with transparent pause controls and visibility into who viewed a pin), set shared reminders for meals, medicines, or heading home, and trigger a one-tap SOS featuring a 3-second countdown override, live alerts, 112 dialer, and offline SMS fallback.",
+      "For elders, Senior Simple Mode presents an oversized, high-contrast 3-button safety screen in both English and Hindi so getting help or checking in feels effortless for every generation.",
     ],
     highlights: [
       {
-        title: "Clean Household Overview",
+        title: "On-Demand Ping",
         description:
-          "See daily routines, home checklists, and upcoming items together in one structured, easy-to-scan dashboard.",
+          "Zero invasive 24/7 spy tracking. Pause anytime with a reason and always see who viewed your pin.",
       },
       {
-        title: "Instant Browser Access",
+        title: "Shared Family Alarms",
         description:
-          "Lightweight engineering keeps loading quick on everyday phones and laptops with zero bulky software downloads.",
+          "Send calm family reminders for heading home, meal times, and daily medicine schedules.",
       },
       {
-        title: "Zero Steep Learning Curve",
+        title: "One-Tap SOS",
         description:
-          "Thoughtful spacing and clear labels make the app intuitive for every family member from day one.",
+          "Includes a 3-second countdown override, live alerts, instant 112 dialer, and offline SMS fallback.",
       },
       {
-        title: "Built for Real Routines",
+        title: "Senior Simple Mode",
         description:
-          "Focused on practical day-to-day usefulness rather than cluttered features you never actually touch.",
+          "Oversized, high-contrast 3-button safety screen designed clearly in both English and Hindi.",
       },
     ],
     howToUse: [
       {
         step: "01",
-        title: "Launch HomePulse",
+        title: "Open HomePulse",
         description:
-          "Open homepulse.vibears.in directly in your phone or desktop browser for fast access.",
+          "Visit homepulse.vibears.in to download the Android (APK) or iOS (Beta) build or explore family safety features.",
       },
       {
         step: "02",
-        title: "Review your daily view",
+        title: "Connect trusted family",
         description:
-          "Check ongoing household tasks, routines, and organized utility cards from the clean main dashboard.",
+          "Set up private check-ins, shared meal/medicine alarms, and optional Safe Zones without intrusive tracking.",
       },
       {
         step: "03",
-        title: "Keep routines effortless",
+        title: "Stay reassured every day",
         description:
-          "Stay on top of recurring home details smoothly in just a minute or two each day.",
+          "Use On-Demand Ping, Senior Simple Mode, or One-Tap SOS whenever your family needs quick peace of mind.",
       },
     ],
     useCases: [
-      "Simplifying recurring household checklists and reminders",
-      "Keeping shared everyday details easy to find on mobile",
-      "Replacing scattered sticky notes and chat reminders",
-      "Quick browser-based home organization with zero bloat",
+      "Checking in on parents or kids without 24/7 spy tracking",
+      "Sending shared reminders for medicines, meals, and reaching home",
+      "Giving elders a clear 3-button English/Hindi safety screen",
+      "Emergency one-tap SOS with 112 dialer & offline SMS fallback",
     ],
     faqs: [
       {
-        question: "What is HomePulse used for?",
+        question: "Does HomePulse track family members 24/7 secretly?",
         answer:
-          "HomePulse is a lightweight home and utility web app within the Vibears ecosystem focused on simplifying everyday household organization, checklists, and routines.",
+          "No. HomePulse is built strictly around consent and privacy — it uses On-Demand Ping with zero invasive 24/7 spy tracking, zero data selling, and 100% ad-free design.",
       },
       {
-        question: "Does HomePulse work on both mobile and desktop?",
+        question: "How does One-Tap SOS work during an emergency?",
         answer:
-          "Yes. HomePulse is built responsively so you can view and manage household utilities smoothly across smartphones, tablets, and desktop browsers.",
+          "One-Tap SOS includes a 3-second countdown override to prevent accidental taps, live FCM alerts, quick 112 dialer access, and offline SMS fallback.",
       },
       {
-        question: "Why choose a lightweight web utility over heavy apps?",
+        question: "Is HomePulse easy for senior citizens to use?",
         answer:
-          "A fast browser-based utility opens instantly, stays simple for everyone at home to use, and avoids the clutter and storage overhead of oversized apps.",
+          "Yes. Senior Mode provides an oversized, high-contrast 3-button safety interface available in both English and Hindi.",
       },
     ],
     relatedArticleSlug: "everyday-home-utilities-simpler-routines",
