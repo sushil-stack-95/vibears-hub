@@ -110,6 +110,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/data-deletion" className="transition-colors hover:text-[#141518]">
+                  Data Deletion
+                </Link>
+              </li>
+              <li>
                 <a
                   href="/ads.txt"
                   className="transition-colors hover:text-[#141518]"

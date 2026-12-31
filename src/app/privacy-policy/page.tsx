@@ -192,8 +192,15 @@ export default function PrivacyPolicyPage() {
             Depending on your jurisdiction — including under India&apos;s Digital Personal Data
             Protection (DPDP) framework, the EEA/UK GDPR, or similar privacy laws — you may have the
             right to request access to, correction of, or deletion of personal information you have
-            shared with us, as well as the right to withdraw consent where applicable. To submit a
-            request, write to us using the contact address below.
+            shared with us, as well as the right to withdraw consent where applicable. For
+            step-by-step instructions (including Facebook/Meta login removal), visit our{" "}
+            <Link
+              href="/data-deletion"
+              className="font-semibold text-[#141518] underline underline-offset-2"
+            >
+              User Data Deletion Instructions
+            </Link>{" "}
+            page or write to us using the contact address below.
           </p>
         </section>
 
